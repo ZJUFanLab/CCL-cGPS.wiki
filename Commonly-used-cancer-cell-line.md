@@ -15,7 +15,7 @@
 - __Colorectal cancer__ ([COADREAD](https://github.com/ZJUFanLab/CCL-cGPS/wiki/The-Cancer-Genome-Atlas-(TCGA)))
   - Colon adenocarcinoma ([COAD](https://github.com/ZJUFanLab/CCL-cGPS/wiki/The-Cancer-Genome-Atlas-(TCGA))): `HT-29`
   - Colon mucinous adenocarcinoma: `NA`
-  - Rectal adenocarcinoma ([READ](https://github.com/ZJUFanLab/CCL-cGPS/wiki/The-Cancer-Genome-Atlas-(TCGA)): `RCM-1`
+  - Rectal adenocarcinoma ([READ](https://github.com/ZJUFanLab/CCL-cGPS/wiki/The-Cancer-Genome-Atlas-(TCGA))): `RCM-1`
   - KRAS mutated: `HCT116`
 
 - __Esophagus cancer__ ([ESCA](https://github.com/ZJUFanLab/CCL-cGPS/wiki/The-Cancer-Genome-Atlas-(TCGA)))
