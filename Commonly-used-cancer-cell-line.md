@@ -56,7 +56,7 @@
 - __Prostatic cancer__ ([PRAD](https://github.com/ZJUFanLab/CCL-cGPS/wiki/The-Cancer-Genome-Atlas-(TCGA)))
   - PRAD: `PC-3`
 
-- __Melanoma__ ([SKCM](https://github.com/ZJUFanLab/CCL-cGPS/wiki/The-Cancer-Genome-Atlas-(TCGA))
+- __Melanoma__ ([SKCM](https://github.com/ZJUFanLab/CCL-cGPS/wiki/The-Cancer-Genome-Atlas-(TCGA)))
   - SKCM: `A-375`
 
 - __Stomach cancer__ ([STAD](https://github.com/ZJUFanLab/CCL-cGPS/wiki/The-Cancer-Genome-Atlas-(TCGA)))
