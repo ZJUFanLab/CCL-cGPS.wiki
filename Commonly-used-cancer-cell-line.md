@@ -33,7 +33,7 @@
 - __Kidney cancer__
   - Kidney chromophobe ([KICH](https://github.com/ZJUFanLab/CCL-cGPS/wiki/The-Cancer-Genome-Atlas-(TCGA))): `NA`
   - Kidney renal clear cell carcinoma ([KIRC](https://github.com/ZJUFanLab/CCL-cGPS/wiki/The-Cancer-Genome-Atlas-(TCGA))): `786-O`
-  - Kidney renal papillary cell carcinoma ([KIRP](https://github.com/ZJUFanLab/CCL-cGPS/wiki/The-Cancer-Genome-Atlas-(TCGA))): ACHN`
+  - Kidney renal papillary cell carcinoma ([KIRP](https://github.com/ZJUFanLab/CCL-cGPS/wiki/The-Cancer-Genome-Atlas-(TCGA))): `ACHN`
 
 - __Liver cancer__
   - Liver hepatocellular carcinoma ([LIHC](https://github.com/ZJUFanLab/CCL-cGPS/wiki/The-Cancer-Genome-Atlas-(TCGA))): `Hep_G2`
